@@ -1,6 +1,8 @@
 import { Heart, Leaf, ShieldCheck } from "lucide-react";
 import { RequestButton } from "@/components/site/request-button";
 import { HistoryTimeline } from "@/components/site/history-timeline";
+import { MissionSection } from "@/components/site/mission-section";
+import { ValuesSection } from "@/components/site/values-section";
 
 export const metadata = {
   title: "О VitaResort — VitaResort",
@@ -45,45 +47,9 @@ export default function AboutPage() {
         </div>
       </section>
       <HistoryTimeline />
-      <section className="section">
-        <div className="container">
-          <div className="section-heading">
-            <div>
-              <div className="section-kicker">Что для нас важно</div>
-              <h2>Три принципа VitaResort</h2>
-            </div>
-          </div>
-          <div className="service-grid">
-            <article className="service-card">
-              <div className="service-icon">
-                <Heart aria-hidden="true" />
-              </div>
-              <h2>Человечность</h2>
-              <p>
-                Слушаем, замечаем детали и относимся к каждому гостю с
-                вниманием.
-              </p>
-            </article>
-            <article className="service-card">
-              <div className="service-icon">
-                <Leaf aria-hidden="true" />
-              </div>
-              <h2>Связь с природой</h2>
-              <p>
-                Выбираем места, где красота окружающего мира становится частью
-                отдыха.
-              </p>
-            </article>
-            <article className="service-card">
-              <div className="service-icon">
-                <ShieldCheck aria-hidden="true" />
-              </div>
-              <h2>Надёжность</h2>
-              <p>Создаём понятный и комфортный опыт на каждом этапе поездки.</p>
-            </article>
-          </div>
-        </div>
-      </section>
+      <MissionSection />
+      <ValuesSection />
+
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
           <div className="cta-panel">
