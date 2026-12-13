@@ -147,7 +147,7 @@ $serif: Georgia, "Times New Roman", serif;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  padding-top: 82px; // высота .header-inner
+  padding-top: 70px; // высота .header-inner
 }
 
 .eyebrow {
@@ -1952,7 +1952,11 @@ button.text-link {
 
   .value-card,
   .value-card-inner {
-    min-height: 236px;
+    min-height: 150px;
+  }
+  .value-title {
+    font: 600 16px/1.18 $serif;
+    letter-spacing: -0.01em;
   }
 }
 
